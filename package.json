@@ -1,0 +1,10 @@
+{
+  "name": "api-monitor-bot",
+  "version": "1.0.0",
+  "description": "Automated API Health Monitoring Bot with ClickUp Integration",
+  "main": "monitor.js",
+  "scripts": {
+    "start": "node monitor.js"
+  },
+  ...
+}
